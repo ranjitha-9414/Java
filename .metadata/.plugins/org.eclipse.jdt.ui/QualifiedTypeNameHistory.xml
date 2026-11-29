@@ -2,7 +2,6 @@
 <qualifiedTypeNameHistroy>
     <fullyQualifiedTypeName name="Pgm1.Pgm2"/>
     <fullyQualifiedTypeName name="java.util.Arrays"/>
-    <fullyQualifiedTypeName name="java.util.ArrayList"/>
     <fullyQualifiedTypeName name="LinkedList"/>
     <fullyQualifiedTypeName name="LinkedList1"/>
     <fullyQualifiedTypeName name="java.util.ArrayDeque"/>
@@ -25,7 +24,6 @@
     <fullyQualifiedTypeName name="TextEditor"/>
     <fullyQualifiedTypeName name="Hospital"/>
     <fullyQualifiedTypeName name="Factory"/>
-    <fullyQualifiedTypeName name="java.lang.Override"/>
     <fullyQualifiedTypeName name="Producer"/>
     <fullyQualifiedTypeName name="Consumer"/>
     <fullyQualifiedTypeName name="java.lang.Runnable"/>
@@ -41,4 +39,11 @@
     <fullyQualifiedTypeName name="java.io.ObjectOutputStream"/>
     <fullyQualifiedTypeName name="java.io.FileInputStream"/>
     <fullyQualifiedTypeName name="java.io.ObjectInputStream"/>
+    <fullyQualifiedTypeName name="Demo1"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.lang.SuppressWarnings"/>
+    <fullyQualifiedTypeName name="minAge"/>
+    <fullyQualifiedTypeName name="maxAge"/>
+    <fullyQualifiedTypeName name="oneParameter"/>
 </qualifiedTypeNameHistroy>
