@@ -2094,3 +2094,73 @@
 2026-12-10 06:40:00.460: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-10 06:40:00.460: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-10 08:02:56.662: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:29:38.128: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:29:38.128: [INFO] Profiles total count: 1
+2026-12-12 04:29:38.128: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:29:38.128: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:29:38.128: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:29:38.128: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 04:29:38.128: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 04:29:38.128: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 04:29:38.128: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:29:38.190: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:58:21.132: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:58:21.132: [INFO] Profiles total count: 1
+2026-12-12 04:58:21.132: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:58:21.132: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:58:21.132: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:58:21.132: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 04:58:21.132: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 04:58:21.132: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 04:58:21.132: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:58:23.612: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:59:00.071: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:59:00.071: [INFO] Profiles total count: 1
+2026-12-12 04:59:00.071: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:59:00.071: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:59:00.071: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:59:00.071: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 04:59:00.071: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 04:59:00.071: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 04:59:00.071: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:59:03.278: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:59:31.648: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:59:31.648: [INFO] Profiles total count: 1
+2026-12-12 04:59:31.648: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:59:31.648: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 04:59:31.648: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 04:59:31.648: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 04:59:31.648: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 04:59:31.648: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 04:59:31.648: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 04:59:35.094: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:01:10.949: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:01:10.949: [INFO] Profiles total count: 1
+2026-12-12 05:01:10.949: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:01:10.949: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:01:10.949: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:01:10.949: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 05:01:10.949: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 05:01:10.949: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 05:01:10.949: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:01:18.224: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:28:23.138: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:28:23.138: [INFO] Profiles total count: 1
+2026-12-12 05:28:23.138: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:28:23.138: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:28:23.138: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:28:23.138: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 05:28:23.138: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 05:28:23.138: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 05:28:23.138: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:28:23.219: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:28:29.760: [INFO] CurrentProfilePath: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:28:29.760: [INFO] Profiles total count: 1
+2026-12-12 05:28:29.760: [INFO] Profile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:28:29.760: [INFO] LastUsedProfileDir: C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 05:28:29.760: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-06T10:11:44.604Z
+2026-12-12 05:28:29.760: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 05:28:29.760: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 05:28:29.760: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 05:28:29.760: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 05:29:46.480: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
