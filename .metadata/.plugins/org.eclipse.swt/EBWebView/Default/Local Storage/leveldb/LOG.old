@@ -1,3 +1,5 @@
-2026/12/12-10:58:23.203 5d10 Reusing MANIFEST C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/12-10:58:23.204 5d10 Recovering log #3
-2026/12/12-10:58:23.208 5d10 Reusing old log C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+2026/12/21-11:04:51.572 5c54 Recovering log #7
+2026/12/21-11:04:51.572 5c54 Level-0 table #9: started
+2026/12/21-11:04:51.573 5c54 Level-0 table #9: 0 bytes OK
+2026/12/21-11:04:51.631 5c54 Delete type=0 #7
+2026/12/21-11:04:51.631 5c54 Delete type=3 #5

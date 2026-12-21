@@ -1,3 +1,13 @@
-2026/12/12-10:58:29.764 2908 Reusing MANIFEST C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/12-10:58:29.765 2908 Recovering log #3
-2026/12/12-10:58:29.765 2908 Reusing old log C:\Users\cranj\eclipse-workspace\ranjitha\May\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/21-11:07:38.268 43b0 Recovering log #10
+2026/12/21-11:07:38.269 43b0 Level-0 table #12: started
+2026/12/21-11:07:38.272 43b0 Level-0 table #12: 124 bytes OK
+2026/12/21-11:07:38.291 43b0 Delete type=0 #10
+2026/12/21-11:07:38.291 43b0 Delete type=3 #8
+2026/12/21-11:07:38.293 57d0 Compacting 4@0 + 0@1 files
+2026/12/21-11:07:38.298 57d0 Generated table #14@0: 14 keys, 257 bytes
+2026/12/21-11:07:38.299 57d0 Compacted 4@0 + 0@1 files => 257 bytes
+2026/12/21-11:07:38.301 57d0 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/21-11:07:38.303 57d0 Delete type=2 #3
+2026/12/21-11:07:38.303 57d0 Delete type=2 #6
+2026/12/21-11:07:38.303 57d0 Delete type=2 #9
+2026/12/21-11:07:38.303 57d0 Delete type=2 #12
