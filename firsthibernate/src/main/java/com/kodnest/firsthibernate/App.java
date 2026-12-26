@@ -11,7 +11,7 @@ public class App {
     public static void main(String[] args) {
        Scanner sc = new Scanner(System.in);
        System.out.println("Enter the employee name , gender and salary: ");
-       Employee emp = new Employee( sc.next(), sc.next(), sc.nextInt());
+       Employee emp = new Employee( sc.next(), sc.next(), sc.nextDouble());
      
       //step 1: Load the configuration 
     Configuration conf =   new Configuration();
